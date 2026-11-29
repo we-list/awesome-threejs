@@ -6,6 +6,7 @@
 - [threejs.org/examples](http://threejs.org/examples/)
 - [threejs.org/editor](http://threejs.org/editor/)
 - [StagePeek](https://stagepeek.live/) - Interactive 2D seating charts & 3D concert venue sightline simulator across 201 stadiums and arenas built with Three.js
+- [Warship Workshop](https://antgames.ai/play/warship-workshop/) - Free browser game: build a 3D space warship from 289 parts, then watch it fight, built with Three.js
 
 ---
 
