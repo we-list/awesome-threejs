@@ -12,6 +12,7 @@
 - [Talk: Cloud Gaming for THREE.js](http://jeromeetienne.github.io/threex.cloudgaming/slides/)
 - [threex - Game Extensions for Three.js](https://github.com/jeromeetienne/threex)
 - [ThreeNodes - Visual Web Client Programming for webgl](https://github.com/idflood/ThreeNodes.js)
+- [webgl-animation-skills - Agent skills that teach AI coding agents to build Three.js, GLSL shader and particle animations](https://github.com/iart-ai/webgl-animation-skills)
 
 ---
 
