@@ -6,6 +6,7 @@
 - [threejs.org/examples](http://threejs.org/examples/)
 - [threejs.org/editor](http://threejs.org/editor/)
 - [StagePeek](https://stagepeek.live/) - Interactive 2D seating charts & 3D concert venue sightline simulator across 201 stadiums and arenas built with Three.js
+- [Seat Viewpoint](https://seatvp.com/) - Free interactive 3D stadium, arena, and concert seat view simulator with side-by-side sightline comparison across 268+ global venues built with Three.js
 
 ---
 
