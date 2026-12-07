@@ -6,6 +6,7 @@
 - [threejs.org/examples](http://threejs.org/examples/)
 - [threejs.org/editor](http://threejs.org/editor/)
 - [StagePeek](https://stagepeek.live/) - Interactive 2D seating charts & 3D concert venue sightline simulator across 201 stadiums and arenas built with Three.js
+- [Monet 100](https://100yearsmonet.com/) - A WebGL gallery where you walk on water through Claude Monet's paintings, with baked lighting from a Blender Python pipeline ([source](https://github.com/Egaliy/monet-100)). Awwwards Site of the Day
 
 ---
 
