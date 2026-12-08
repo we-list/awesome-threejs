@@ -6,6 +6,7 @@
 - [threejs.org/examples](http://threejs.org/examples/)
 - [threejs.org/editor](http://threejs.org/editor/)
 - [StagePeek](https://stagepeek.live/) - Interactive 2D seating charts & 3D concert venue sightline simulator across 201 stadiums and arenas built with Three.js
+- [TrueDraft CAD](https://github.com/truedraftcad/truedraft-cad) - Open-source (AGPL-3.0) browser-native 2D/3D architectural floor plan CAD studio with live Three.js cutaway, walkthroughs, AutoCAD .DXF import, and 3D-print .STL export
 
 ---
 
