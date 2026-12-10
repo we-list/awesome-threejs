@@ -6,6 +6,7 @@
 - [threejs.org/examples](http://threejs.org/examples/)
 - [threejs.org/editor](http://threejs.org/editor/)
 - [StagePeek](https://stagepeek.live/) - Interactive 2D seating charts & 3D concert venue sightline simulator across 201 stadiums and arenas built with Three.js
+- [Metacube: Quantum Resistance](https://metacube.games) - Open-source (MIT) multiplayer 3D voxel browser MMO rendered with Three.js and React Three Fiber.
 
 ---
 
