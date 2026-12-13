@@ -25,3 +25,7 @@
 - [react-three-renderer](https://github.com/toxicFork/react-three-renderer)
 - [react-threejs](https://github.com/fritx/react-threejs)
 - [vue-threejs](https://github.com/fritx/vue-threejs)
+
+---
+
+- [scenecn](https://github.com/WhyTan00/scenecn) - Git-native, shadcn-style procedural Three.js / WebGPU 3D asset registry with dual-mode PBR + path-traced studio, zero-install CLI, and MCP server
