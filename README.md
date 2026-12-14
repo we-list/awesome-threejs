@@ -6,6 +6,7 @@
 - [threejs.org/examples](http://threejs.org/examples/)
 - [threejs.org/editor](http://threejs.org/editor/)
 - [StagePeek](https://stagepeek.live/) - Interactive 2D seating charts & 3D concert venue sightline simulator across 201 stadiums and arenas built with Three.js
+- [OpenCraft](https://playopencraft.com/) - Zero-download Three.js WebGL voxel sandbox (1,234+ blocks, 4.19 km² Ancient Rome 3D) and client-side 3D `.litematic`/`.schem` blueprint viewer
 
 ---
 
