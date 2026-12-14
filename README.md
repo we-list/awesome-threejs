@@ -28,4 +28,4 @@
 
 ---
 
-- [scenecn](https://github.com/WhyTan00/scenecn) - Git-native, shadcn-style procedural Three.js / WebGPU 3D asset registry with dual-mode PBR + path-traced studio, zero-install CLI, and MCP server
+- [OpenAssets-3D](https://github.com/WhyTan00/openassets-3d) - Part of the OpenAssets family: Git-native, shadcn-style procedural Three.js / WebGPU 3D asset registry (20 deterministic assets across 7 categories) with dual-mode PBR + path-traced studio, zero-install CLI, and MCP server
