@@ -6,6 +6,7 @@
 - [threejs.org/examples](http://threejs.org/examples/)
 - [threejs.org/editor](http://threejs.org/editor/)
 - [StagePeek](https://stagepeek.live/) - Interactive 2D seating charts & 3D concert venue sightline simulator across 201 stadiums and arenas built with Three.js
+- [Pure Cube](https://rubik33.xyz/en/) - Interactive 3D Rubik's Cube guide, timer, 3D solver, and CFOP trainer built with Three.js and WebGL
 
 ---
 
