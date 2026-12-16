@@ -6,6 +6,7 @@
 - [threejs.org/examples](http://threejs.org/examples/)
 - [threejs.org/editor](http://threejs.org/editor/)
 - [StagePeek](https://stagepeek.live/) - Interactive 2D seating charts & 3D concert venue sightline simulator across 201 stadiums and arenas built with Three.js
+- [Swiatlocien](https://github.com/kamil-czurak/swiatlocien) - Free 3D lighting reference for artists: head, skull and sphere with key, bounce and rim light, value study and planes of the head, built with Three.js
 
 ---
 
