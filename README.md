@@ -6,6 +6,7 @@
 - [threejs.org/examples](http://threejs.org/examples/)
 - [threejs.org/editor](http://threejs.org/editor/)
 - [StagePeek](https://stagepeek.live/) - Interactive 2D seating charts & 3D concert venue sightline simulator across 201 stadiums and arenas built with Three.js
+- [Size Comparison Game (3D)](https://playsizecomparison.com/) - Free 3D visual scale estimation game and 1:1 compare studio with 269 real-world objects, dinosaurs, landmarks, planets, and 84 equal-area countries built with Three.js
 
 ---
 
