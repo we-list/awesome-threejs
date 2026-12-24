@@ -6,6 +6,7 @@
 - [threejs.org/examples](http://threejs.org/examples/)
 - [threejs.org/editor](http://threejs.org/editor/)
 - [StagePeek](https://stagepeek.live/) - Interactive 2D seating charts & 3D concert venue sightline simulator across 201 stadiums and arenas built with Three.js
+- [Tug Theory](https://playtugtheory.com/cloth-cutting/) - Three.js r174 cloth studio with a 90 Hz solver and a free 2D preview of cutting and drying fabric.
 
 ---
 
