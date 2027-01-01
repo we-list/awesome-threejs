@@ -25,3 +25,4 @@
 - [react-three-renderer](https://github.com/toxicFork/react-three-renderer)
 - [react-threejs](https://github.com/fritx/react-threejs)
 - [vue-threejs](https://github.com/fritx/vue-threejs)
+- [BotsTest AI Lab](https://ai.botstest.com/) - Interactive browser 3D physics and robotics simulator combining MuJoCo 4.2.0 WASM, Rapier3D WASM, and Cannon-es with Three.js WebGL rendering across 74 robot models and 35 scenes
